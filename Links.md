@@ -8,3 +8,6 @@ https://docs.google.com/document/d/1cdLC6Bir9CjJkeqhyV436eDnq0ZXactgogsdaZNYVxM/
 
 #Hjemmeside
 https://oenskeportalen.zap345502-1.plesk08.zap-webspace.com/
+
+#Link til APP
+https://github.com/lasse-schmidt/Oenskeportalen-app
